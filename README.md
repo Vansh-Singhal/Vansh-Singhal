@@ -1,3 +1,5 @@
+I'm a full-stack software engineer and final-year Computer Science student in New Delhi. I ship production features in **TypeScript, React, Next.js, Node.js and Go**, and right now that means an AI agent app used by 10k+ people a month.
+
 <p>
 <a href="https://vansh-singhal.pages.dev/">
   <picture>
@@ -15,8 +17,6 @@
   <a href="https://leetcode.com/u/vansh_singhal_11/"><img src="assets/button-leetcode.svg" height="42" alt="LeetCode"></a>
   <a href="mailto:vansh.singhal@hotmail.com"><img src="assets/button-email.svg" height="42" alt="Email"></a>
 </p>
-
-I'm a full-stack software engineer and final-year Computer Science student in New Delhi. I ship production features in **TypeScript, React, Next.js, Node.js and Go**, and right now that means an AI agent app used by 10k+ people a month.
 
 ## Experience
 
@@ -47,20 +47,13 @@ I'm a full-stack software engineer and final-year Computer Science student in Ne
 ## Projects
 
 <p align="center">
-  <a href="https://vansh-singhal.pages.dev/#sitcoin"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sitcoin-still.webp"><img src="assets/sitcoin.webp" width="400" alt="SitCoin: signing in, sending 2,000 rupees and asking for it back"></picture></a>
-  <a href="https://vansh-singhal.pages.dev/#nextstop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/nextstop-still.webp"><img src="assets/nextstop.webp" width="400" alt="NextStop: searching for a React job, applying and getting accepted"></picture></a>
-  <a href="https://vansh-singhal.pages.dev/#ai-callmate"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ai-callmate-still.webp"><img src="assets/ai-callmate.webp" width="400" alt="AI-CallMate: starting a video meeting and asking the AI chat for next steps"></picture></a>
-  <a href="https://vansh-singhal.pages.dev/#mavi-erp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mavi-erp-still.webp"><img src="assets/mavi-erp.webp" width="400" alt="Mavi ERP: registering a company, adding an employee and editing their role"></picture></a>
-  <a href="https://vansh-singhal.pages.dev/#blackjack"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/blackjack-still.webp"><img src="assets/blackjack.webp" width="400" alt="Blackjack: two rounds, a loss and then a win"></picture></a>
-  <a href="https://vansh-singhal.pages.dev/#munchmap"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/munchmap-still.webp"><img src="assets/munchmap.webp" width="400" alt="MunchMap: ordering a burger on a phone and following it until it is ready"></picture></a>
+  <a href="https://vansh-singhal.pages.dev/#sitcoin"><img src="assets/project-sitcoin.svg" width="412" alt="SitCoin: UPI-style payments"></a>
+  <a href="https://vansh-singhal.pages.dev/#nextstop"><img src="assets/project-nextstop.svg" width="412" alt="NextStop: find a job and track it"></a>
+  <a href="https://vansh-singhal.pages.dev/#munchmap"><img src="assets/project-munchmap.svg" width="412" alt="MunchMap: campus food ordering"></a>
+  <a href="https://vansh-singhal.pages.dev/#ai-callmate"><img src="assets/project-ai-callmate.svg" width="412" alt="AI-CallMate: video calls with AI chat"></a>
+  <a href="https://vansh-singhal.pages.dev/#mavi-erp"><img src="assets/project-mavi-erp.svg" width="412" alt="Mavi ERP: one ERP, many companies"></a>
+  <a href="https://vansh-singhal.pages.dev/#blackjack"><img src="assets/project-blackjack.svg" width="412" alt="Blackjack: card game in plain JavaScript"></a>
 </p>
-
-- **SitCoin**: UPI-style payments by contact, account or QR code, where you can ask for a transfer to be reversed.<br>React, Redux Toolkit, Node.js, MongoDB, JWT · [Live](https://sit-coin.onrender.com) · [Code](https://github.com/Vansh-Singhal/Sit-Coin)
-- **NextStop**: a job site where students follow every application and recruiters review it, with a 3D home page.<br>React, Three.js, Node.js, MongoDB, Cloudinary · [Live](https://nextstop-production.up.railway.app) · [Code](https://github.com/Vansh-Singhal/nextstop)
-- **MunchMap**: a food-ordering backend with four services behind a GraphQL gateway, linked by RabbitMQ events.<br>TypeScript, Node.js, GraphQL, RabbitMQ, Docker · [Code](https://github.com/Vansh-Singhal/MunchMap)
-- **AI-CallMate**: video rooms over WebRTC with live chat and AI replies.<br>Next.js, TypeScript, LiveKit, OpenAI · [Code](https://github.com/Vansh-Singhal/AI-CALLMATE)
-- **Mavi ERP**: one system for many companies, each with its own admins, employees and access rules.<br>Java, Spring Boot, Spring Security, MySQL · [Demo](https://vansh-singhal.pages.dev/#mavi-erp)
-- **Blackjack**: the full card game with OOP and MVC, and no framework.<br>JavaScript, Tailwind CSS · [Play](https://blackjack-game-fsdproject.vercel.app/) · [Code](https://github.com/Vansh-Singhal/blackjack-game)
 
 ## Skills
 
@@ -84,16 +77,3 @@ I'm a full-stack software engineer and final-year Computer Science student in Ne
 | **Cloud and DevOps** | AWS, Docker, Kubernetes basics, CI/CD, Cloudflare, Vercel |
 | **AI and tools** | Claude Code, Codex, agent orchestration, Git, integration testing |
 | **Core CS** | Data structures and algorithms, with 280 LeetCode problems solved, 75+ of them hard |
-
-## Say hello
-
-<p>
-<a href="mailto:vansh.singhal@hotmail.com">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/contact-small-still.svg">
-    <source media="(max-width: 600px)" srcset="assets/contact-small.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/contact-still.svg">
-    <img src="assets/contact.svg" width="100%" alt="Want to connect with me? vansh.singhal@hotmail.com">
-  </picture>
-</a>
-</p>
